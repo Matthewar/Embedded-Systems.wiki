@@ -8,3 +8,6 @@ For variables, class names, constants, etc. we will use camelCase for naming.
 "camelCase is the practice of writing compound words or phrases such that each word or abbreviation in the middle of the phrase begins with a capital letter" [Wikipedia](https://en.wikipedia.org/wiki/Camel_case).
 
 **We will be using lower camel case,** where the first letter is lower case and subsequent words have an upper case initial letter. E.g. _lowerCamelCase_
+
+# File Naming
+A class _MyClass_ should be placed alone in the file _MyClass.py_.
