@@ -1,4 +1,4 @@
-This page documents the methods and variables of the class _SensorLib_. ** NOT YET RELEASED **
+This page documents the methods and variables of the class _SensorLib_. **NOT YET RELEASED**
 
 # Methods
 
