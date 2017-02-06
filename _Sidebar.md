@@ -4,4 +4,4 @@
 - [[Class Template|Classes Wiki Template]]
 
 ## Classes
-- [[SensorLib|Classes: SensorLib]]
+- [[TSL2561Lib (Lux sensor)|Classes: TSL2561Lib]]
