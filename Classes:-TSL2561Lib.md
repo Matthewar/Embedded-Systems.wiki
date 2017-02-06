@@ -22,8 +22,7 @@ This class is for interfacing by I2C with the lux sensor TSL2561.
 ## Private:
 | Method | Arguments | Return | Details |
 | --- | --- | --- | --- |
-| \_\_init\_\_(): | None | None | Constructor: Starts I2C |
-| \_\_del\_\_(): | None | None | Destructor: Ends I2C |
+| \_\_init\_\_(i2c,addr="FLOAT"): | _i2c_: (I2C object) from parent<br />_addr_: (String) State of ADDR pin, see SLAVE_ADDRS dictionary; Defaults to float. | None | Constructor: Loads I2C |
 | \_\_WriteData(Reg,Data): | _Reg_: Register to be written to<br /> _Data_: Byte to be written to _Reg_ | None | Writes single byte to a register |
 | \_\_ReadData(Reg): | _Reg_: Register to be read from | Byte read from _Reg_ | Reads and returns a single byte from a register |
 
