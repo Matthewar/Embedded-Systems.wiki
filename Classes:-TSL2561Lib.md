@@ -1,10 +1,12 @@
-This page documents the methods and variables of the class _SensorLib_. **NOT YET RELEASED**
+This page documents the methods and variables of the class _TSL2561Lib_. **NOT YET RELEASED**
+
+This class is for interfacing by I2C with the lux sensor TSL2561.
 
 # Methods
 
 ## Public:
 | Method | Arguments | Return | Details |
-| --- | --- | --- | --- |
+| ------ | --------- | ------ | ------- |
 | PowerUp(Force=false) | _Force_: (Boolean) Send the signal to the sensor even if program thinks it is already on; Defaults to false. | None | Used to turn on the sensor |
 | PowerDown(Force=false) | _Force_: (Boolean) Send the signal to the sensor even if program thinks it is already off; Defaults to false. | None | Used to turn off the sensor |
 | SetGainMode(Mode) | _Mode_: (SensorLib.GainMode/Boolean) Choose gain mode (true = SensorLib.X16, false = SensorLib.X1) | None | Used to change the gain mode of the ADCs |
@@ -28,5 +30,18 @@ This page documents the methods and variables of the class _SensorLib_. **NOT YE
 # Variables/Constants
 
 ## Public
+| Name | Details |
+| ---- | ------- |
+| INTERNAL_REGISTER | Dictionary of register names and associated addresses<br />Keys: "CONTROL", "TIMING", "THRESLOWLOW", "THRESHIGHLOW", "THRESHIGHHIGH", "INTERRUPT", "CRC", "ID", "DATA0LOW", "DATA0HIGH", "DATA1LOW", "DATA1HIGH" |
+| GAIN_MODE | Dictionary of gain modes<br />Keys: "X1", "X16" |
+| INTEG_TIME | Dictionary of integration times and associated field values<br />Keys: "13.7ms", "101ms", "402ms", "MAN" |
+| INTR_CTRL_SEL | Dictionary of interrupt modes<br />Keys: "OFF", "LVL", "SMB", "TST" |
+| INTR_PERS_SEL | Array of interrupt persistence modes<br />Indices: 0 - every AC cycle generates interrupt; 1 - Any value outside of threshold range; 2 to 15 - number of integration time periods out of range generate a interrupt |
+| SLAVE_ADDRS | Dictionary of slave pin connections and associated addresses<br />Keys: "GND", "FLOAT", "VDD" |
 
 ## Private
+| Name | Details |
+| ---- | ------- |
+| __COMMAND_BIT | B used to access command register |
+| __WORD_BIT | Bit in command register used to use word protocol in I2C |
+| __INTR_CLR_BIT | Bit in command register used to clear interrupt |
