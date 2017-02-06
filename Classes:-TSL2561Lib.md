@@ -27,8 +27,7 @@ This class is for interfacing by I2C with the lux sensor TSL2561.
 | \_\_WriteData(Reg,Data): | _Reg_: Register to be written to<br /> _Data_: Byte to be written to _Reg_ | None | Writes single byte to a register |
 | \_\_ReadData(Reg): | _Reg_: Register to be read from | Byte read from _Reg_ | Reads and returns a single byte from a register |
 
-# Variables/Constants
-
+# Constants
 ## Public
 | Name | Details |
 | ---- | ------- |
@@ -45,3 +44,17 @@ This class is for interfacing by I2C with the lux sensor TSL2561.
 | __COMMAND_BIT | B used to access command register |
 | __WORD_BIT | Bit in command register used to use word protocol in I2C |
 | __INTR_CLR_BIT | Bit in command register used to clear interrupt |
+| self.__SLAVE_ADDR | Slave address selected for this class' sensor |
+
+# Variables
+## Public
+| Name | Details |
+| ---- | ------- |
+| self.i2c | I2C object passed to class |
+
+## Private
+| Name | Details |
+| ---- | ------- |
+| self.__deviceOn | Whether device is on or off |
+| self.regTiming | What class believes is the contents of the "Timing" register |
+| self.regIntrCtrl | What class believes is the contents of the "Interrupt Control" register |
