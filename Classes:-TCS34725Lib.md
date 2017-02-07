@@ -6,13 +6,27 @@ This class is for interfacing by I2C with the RGB sensor TCS34725.
 ## Public:
 | Method | Arguments | Return | Details |
 | ------ | --------- | ------ | ------- |
+| ClrIntr(): | None | None | Clears interrupt |
+| EnableIntrRGBC(): | None | None | Enables interrupt based on RGBC interrupt values |
+| DisableIntrRGBC(): | None | None | Disables interrupt based on RGBC interrupt values |
+| EnableWaitTimer(): | None | None | Enables wait timer |
+| DisableWaitTimer(): | None | None | Disables wait timer |
+| EnableRGBC(): | None | None | Enables RGBC detection |
+| DisableRGBC(): | None | None | Disables RGBC detection |
+| PowerOn(): | None | None | Turns on device |
+| PowerOff(): | None | None | Turns off device |
+| SetRGBCTiming(mode): | _mode_: (Key<RGBC_INTEG_CYCLES>) Timing mode | None | Chooses integration time for RGBC detection |
+| SetWaitTime(wait): | _wait_: (Key<WAIT_TIMES>) Wait time | None | Sets wait time of chip |
+| SetRGBCLowIntr(value): | _value_: (Int) Lower interrupt value | None | Sets low interrupt value |
+| SetRGBCHighIntr(value): | _value_: (Int) Higher interrupt value | None | Sets high interrupt value |
+| SetIntrPers(pers): | _pers_: (Key<PERS_VALUES>) Persistence value | None | Sets interrupt persistence |
 
 ## Private:
 | Method | Arguments | Return | Details |
 | --- | --- | --- | --- |
 | \_\_init\_\_(i2c): | _i2c_: (I2C object) from parent | None | Constructor: Loads I2C and internal data |
 | \_\_WriteData(reg,data,length): | _reg_: (Int) Register to write to<br />_data_: (Int) Data to send<br />_length_: (Int) Length of data in bytes | None | Writes one or two bytes to the chip |
-| \_\_ReadData(reg,length): | _reg_: (Int) Register to read from<br />_length_: (Int) Number of bytes to read | (Int) Byte(s) read from chip |
+| \_\_ReadData(reg,length): | _reg_: (Int) Register to read from<br />_length_: (Int) Number of bytes to read | (Int) Byte(s) read from chip | Reads one or two bytes from the chip |
 
 # Constants
 ## Public
