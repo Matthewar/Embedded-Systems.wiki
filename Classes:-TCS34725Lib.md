@@ -10,6 +10,9 @@ This class is for interfacing by I2C with the RGB sensor TCS34725.
 ## Private:
 | Method | Arguments | Return | Details |
 | --- | --- | --- | --- |
+| \_\_init\_\_(i2c): | _i2c_: (I2C object) from parent | None | Constructor: Loads I2C and internal data |
+| \_\_WriteData(reg,data,length): | _reg_: (Int) Register to write to<br />_data_: (Int) Data to send<br />_length_: (Int) Length of data in bytes | None | Writes one or two bytes to the chip |
+| \_\_ReadData(reg,length): | _reg_: (Int) Register to read from<br />_length_: (Int) Number of bytes to read | (Int) Byte(s) read from chip |
 
 # Constants
 ## Public
