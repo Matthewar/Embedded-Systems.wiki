@@ -20,6 +20,16 @@ This class is for interfacing by I2C with the RGB sensor TCS34725.
 | SetRGBCLowIntr(value): | _value_: (Int) Lower interrupt value | None | Sets low interrupt value |
 | SetRGBCHighIntr(value): | _value_: (Int) Higher interrupt value | None | Sets high interrupt value |
 | SetIntrPers(pers): | _pers_: (Key<PERS_VALUES>) Persistence value | None | Sets interrupt persistence |
+| SetWaitLong(): | None | None | Turn on wait long |
+| UnsetWaitLong(): | None | None | Turn off wait long |
+| SetRGBCGain(gain): | _gain_: (Key<RGBC_GAINS>) Gain to use for RGBC | Set gain of RGBC |
+| GetID(): | None | String of chip ID | Gets chip identification |
+| GetRGBCClr(): | None | Integer value of clear colour interrupt | Get clear colour interrupt |
+| GetRGBCValid(): | None | Whether RGBC has completed an integration cycle | Check RGBC integration cycle completion |
+| GetClearDataByte(): | None | Integer value of clear light | Find amount of clear light |
+| GetRedDataByte(): | None | Integer value of Red light | Find amount of red light |
+| GetGreenDataByte(): | None | Integer value of Green light | Find amount of green light |
+| GetBlueDataByte(): | None | Integer value of Blue light | Find amount of blue light |
 
 ## Private:
 | Method | Arguments | Return | Details |
